@@ -27,6 +27,12 @@ Você é livre de experimentar com o software que você quiser, mas, para as ati
 #### Regra do grupo Whatsapp
 Ninguém quer chegar depois de 1 dia sem olhar o grupo, encontrar 200 mensagens não lidas. Então evite perguntas desnecessárias, foque no assunte, se tiver alguma dúvida pergunte! Se quer falar que acha o Visual Code mais legal, ok chama alguém no privado e fale.
 
+
+### **Enquete**
+Não deixe de participar da enquete para conhecermos melhor o grupo!
+[Acessar enquete](https://docs.google.com/forms/d/e/1FAIpQLSfS-bFh7PiI-ZE2iNYCV6-KuF759xbld2hollR4XcvZ87L0YA/viewform?usp=sf_link)
+
+
 ## FAQs
 
 **Olhei na disciplina de Estrutura de Dados e eles não usam C++, eles usam C. Não seria melhor estudar C então?**
