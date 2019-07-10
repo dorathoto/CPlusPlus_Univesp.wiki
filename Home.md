@@ -1,1 +1,1 @@
-Welcome to the CPlusPlus_Univesp wiki!
+Utilize o menu a direita para encontrar a página desejada.
