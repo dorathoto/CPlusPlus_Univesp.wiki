@@ -47,6 +47,8 @@ Porque o curso vai usar o C++ em outras disciplinas, como Programação Orientad
 
 Todos eles ou nenhum deles, segundo o gosto do freguês. Nesse grupo de estudos vamos usar o **Code::Blocks**. É importante todo mundo usar a mesma ferramenta porque isso simplifica a vida de quem presta assistência quando alguma coisa não está funcionando como esperado.
 
+O Code::Blocks tem uma vantagem adicional, você precisa assistir uma videoaula de apenas 5 minutos para aprender a intalar, editar e compilar. Isso faz com que possamos focar na linguagem e não tanto na ferramenta.
+
 **Tem vários instaladores no site do Code::Blocks. Qual tenho que instalar?**
 
 Esse aqui: [instalador](https://www.fosshub.com/Code-Blocks.html?dwl=codeblocks-17.12mingw-setup.exe)
