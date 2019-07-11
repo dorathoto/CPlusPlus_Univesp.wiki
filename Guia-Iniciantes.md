@@ -13,7 +13,7 @@ Estudar de forma coletiva a linguagem de programação C++, a qual será de gran
 - O grupo está organizado por níveis.
 - Todos os participantes começam no nível "ZERO".
 - Para passar ao próximo nível, o participante deverá realizar algumas tarefas demonstrando que tem acompanhado o conteúdo do nível prévio.
-- Para comprovar o acompanhamento do conteúdo, o participante posta **UM print por semana** que resume o conteúdo dessa semana.
+- Para comprovar o acompanhamento do conteúdo, o participante posta **UM (1) print** resumindo o conteúdo dessa semana.
 
 **SOFTWARE**:
 
@@ -45,7 +45,7 @@ Porque o curso vai usar o C++ em outras disciplinas, como Programação Orientad
 
 **Qual IDE ou editor de texto é melhor para programar em C++?**
 
-Todos eles ou nenhum deles, segundo o gosto do fregués. Em esse grupo de estudos vamos usar o **Code::Blocks**. É importante todo mundo usar a mesma ferramenta porque isso simplifica a vida de quem presta assistência quando alguma coisa não está funcionando como esperado.
+Todos eles ou nenhum deles, segundo o gosto do freguês. Nesse grupo de estudos vamos usar o **Code::Blocks**. É importante todo mundo usar a mesma ferramenta porque isso simplifica a vida de quem presta assistência quando alguma coisa não está funcionando como esperado.
 
 **Tem vários instaladores no site do Code::Blocks. Qual tenho que instalar?**
 
