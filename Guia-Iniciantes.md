@@ -55,7 +55,7 @@ Se tiver dúvida de como instalar, utilize a nossa wiki page, [clique aqui](http
 
 **E o C++ serve para o que?**
 
-O C++ é uma linguagem que pode ser usada para programar todo tipo de aplicações, mas ele é muito apropriado para aplicações onde as restrições de memória ou a performance é crítica. Pelo fato dele ser uma linguagem de baixo nível, ele também pode ser usado onde outras linguagens não poderiam ser usadas, como programação de microcontroladores (Arduino, por exemplo). É muito usado em programação de games e sistemas operacionais.
+O C++ é uma linguagem que pode ser usada para programar todo tipo de aplicações, mas ela é muito apropriado para aplicações onde as restrições de memória ou a performance é crítica. Pelo fato dele ser uma linguagem de baixo nível, ela também pode ser usada onde outras linguagens não poderiam ser usadas, como programação de microcontroladores (Arduino, por exemplo). É muito usado também em programação de games e sistemas operacionais.
 
 **Como eu faço para passar de nível no grupo?**
 
