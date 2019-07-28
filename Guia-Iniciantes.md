@@ -6,7 +6,7 @@ Isso aqui não é um curso. Isso aqui é um grupo de estudos. Fazer parte do gru
 
 **OBJETIVOS**:
 
-Estudar de forma coletiva a linguagem de programação C++, a qual será de grande utilidade durante percurso do nosso curso de engenharia da computação.
+Estudar de forma coletiva a linguagem de programação C++, a qual será de grande utilidade durante o percurso do nosso curso de engenharia da computação.
 
 **METODOLOGIA**:
 
