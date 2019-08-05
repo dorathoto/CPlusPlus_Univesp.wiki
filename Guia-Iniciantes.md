@@ -63,7 +63,7 @@ O C++ é uma linguagem que pode ser usada para programar todo tipo de aplicaçõ
 
 Você precisa demonstrar que conseguiu pegar o conteúdo das primeiras seis semanas, postando 6 print resumindo o que você aprendeu a cada semana.
 
-**Eu já sei programamr, preciso esperar 6 semanas para passar de nível?**
+**Eu já sei programar, preciso esperar 6 semanas para passar de nível?**
 
 Não precisa, só precisa demonstrar que conhece o mínimo necessário. Veja a lista de tópicos, escreva um código que use esses conteúdos e poste no grupo como "Semana 6".
 
